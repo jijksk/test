@@ -1,0 +1,29 @@
+body {
+  background-color: rgb(226, 222, 222);
+}
+
+.sapaan {
+  text-align: center;
+  color: rgb(16, 143, 194);
+}
+
+.start-list {
+  margin-top: 5px;
+}
+
+p {
+  margin-bottom: 0;
+  margin-top: 3px;
+}
+
+.paragraf-utama {
+  margin-top: 8px;
+}
+.list {
+  margin-top: 4px;
+}
+
+.kucing {
+  width: 600px;
+  height: 300px;
+}
